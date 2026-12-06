@@ -4,1099 +4,935 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0670E0">
-<title>Review Đáng Tiền — Tổng hợp link sản phẩm chính hãng</title>
-<meta name="description" content="Danh sách sản phẩm công nghệ & gia dụng đã đối chiếu thông số hãng trong video của Review Đáng Tiền. Tìm theo số bài để mở nhanh trên Shopee.">
+<title>Review Đáng Tiền — Mục lục sản phẩm</title>
+<meta name="description" content="Mục lục sản phẩm công nghệ và gia dụng đã đối chiếu thông số hãng của Review Đáng Tiền. Bấm đúng số bài để xem giá trên Shopee.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Bricolage+Grotesque:wght@700;800&family=JetBrains+Mono:wght@500;700&family=Oswald:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
-  /* Bảng 3 màu chủ đạo từ video tham chiếu + hệ chữ Hai Tông 70/30 đã học:
-     - Bản Sáng: Nền #FBFBFB | Xanh Đại Dương #0670E0 | Điểm nhấn San Hô #FD836E -> #EE4D2D
-     - Bản Tối : Nền #0B1226 | Coban & Tím Đêm #0F2D99 / #2B1838 | Điểm nhấn Hồng Neon #F94F86
-     - Bộ font : Barlow Condensed 800 + Bricolage Grotesque 800 + Oswald 700 + JetBrains Mono + Be Vietnam Pro */
+  /* Bố cục biên tập 3 màu chuẩn (không dùng hộp bo tròn SaaS / AI card slop):
+     - Bản Sáng: #FBFBFB (Trắng sứ) + #0670E0 (Xanh biển cấu trúc) + #FD836E (San hô nhấn)
+     - Bản Tối : #2B1838 (Tím mận nền) + #0F2D99 (Xanh coban) + #F94F86 (Hồng neon nhấn) + #FBFBFB chữ sáng */
   :root {
-    --bg: #FBFBFB;
-    --bg-soft: #F1F5FC;
-    --card: #FFFFFF;
-    --card-hover: #FFFFFF;
-    --ink: #101A2E;
-    --mute: #576580;
-    --line: #DCE5F2;
-    --brand: #0670E0;
-    --brand-deep: #0F2D99;
-    --brand-soft: #E8F1FD;
-    --accent: #FD836E;
-    --accent-strong: #EE4D2D;
-    --accent-soft: #FFF1EE;
-    --accent-ink: #A63119;
+    --c-paper: #FBFBFB;
+    --c-struct: #0670E0;
+    --c-accent: #FD836E;
+    --c-line: rgba(6, 112, 224, 0.22);
+    --c-ink: #043263;
+    --c-ink-mute: rgba(4, 50, 99, 0.72);
+    --c-cta-text: #04254D;
     --hero-img: url('hero-day.jpg');
-    --hero-scrim: linear-gradient(180deg, rgba(6, 112, 224, 0.86) 0%, rgba(6, 112, 224, 0.60) 64%, rgba(6, 112, 224, 0.22) 100%);
-    --hero-scrim-wide: linear-gradient(96deg, rgba(6, 112, 224, 0.90) 0%, rgba(6, 112, 224, 0.68) 44%, rgba(6, 112, 224, 0.10) 76%, rgba(6, 112, 224, 0.0) 100%);
-    --hero-hl: #FFE0D6;
-    --hero-hl-bar: #FD836E;
-    --nav-bg: rgba(251, 251, 251, 0.86);
-    --shadow-sm: 0 2px 8px rgba(15, 45, 153, 0.05);
-    --shadow-md: 0 14px 34px rgba(15, 45, 153, 0.14);
-    --cta-shadow: 0 8px 18px rgba(238, 77, 45, 0.25);
+    --hero-scrim: linear-gradient(180deg, rgba(6, 112, 224, 0.72) 0%, rgba(6, 112, 224, 0.42) 55%, rgba(6, 112, 224, 0.14) 100%);
+    --hero-scrim-wide: linear-gradient(96deg, rgba(6, 112, 224, 0.84) 0%, rgba(6, 112, 224, 0.48) 44%, rgba(6, 112, 224, 0.05) 78%, rgba(6, 112, 224, 0) 100%);
   }
 
   @media (prefers-color-scheme: dark) {
     :root[data-theme="auto"] {
-      --bg: #0B1226;
-      --bg-soft: #121C38;
-      --card: #152142;
-      --card-hover: #19274D;
-      --ink: #F4F7FC;
-      --mute: #9FB0D1;
-      --line: #263661;
-      --brand: #4EA1FF;
-      --brand-deep: #0F2D99;
-      --brand-soft: rgba(78, 161, 255, 0.14);
-      --accent: #F94F86;
-      --accent-strong: #FD836E;
-      --accent-soft: rgba(249, 79, 134, 0.14);
-      --accent-ink: #FF9BB8;
+      --c-paper: #2B1838;
+      --c-struct: #0F2D99;
+      --c-accent: #F94F86;
+      --c-line: rgba(251, 251, 251, 0.18);
+      --c-ink: #FBFBFB;
+      --c-ink-mute: rgba(251, 251, 251, 0.72);
+      --c-cta-text: #2B1838;
       --hero-img: url('hero-night.jpg');
-      --hero-scrim: linear-gradient(180deg, rgba(43, 24, 56, 0.86) 0%, rgba(15, 45, 153, 0.62) 64%, rgba(43, 24, 56, 0.24) 100%);
-      --hero-scrim-wide: linear-gradient(96deg, rgba(24, 15, 46, 0.90) 0%, rgba(15, 45, 153, 0.56) 46%, rgba(15, 45, 153, 0.08) 78%, rgba(43, 24, 56, 0.0) 100%);
-      --hero-hl: #FF95B8;
-      --hero-hl-bar: #F94F86;
-      --nav-bg: rgba(11, 18, 38, 0.84);
-      --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.26);
-      --shadow-md: 0 14px 32px rgba(0, 0, 0, 0.42);
-      --cta-shadow: 0 8px 20px rgba(249, 79, 134, 0.28);
+      --hero-scrim: linear-gradient(180deg, rgba(43, 24, 56, 0.72) 0%, rgba(15, 45, 153, 0.45) 55%, rgba(43, 24, 56, 0.18) 100%);
+      --hero-scrim-wide: linear-gradient(96deg, rgba(43, 24, 56, 0.86) 0%, rgba(15, 45, 153, 0.44) 46%, rgba(43, 24, 56, 0.04) 80%, rgba(43, 24, 56, 0) 100%);
     }
   }
 
   :root[data-theme="dark"] {
-    --bg: #0B1226;
-    --bg-soft: #121C38;
-    --card: #152142;
-    --card-hover: #19274D;
-    --ink: #F4F7FC;
-    --mute: #9FB0D1;
-    --line: #263661;
-    --brand: #4EA1FF;
-    --brand-deep: #0F2D99;
-    --brand-soft: rgba(78, 161, 255, 0.14);
-    --accent: #F94F86;
-    --accent-strong: #FD836E;
-    --accent-soft: rgba(249, 79, 134, 0.14);
-    --accent-ink: #FF9BB8;
+    --c-paper: #2B1838;
+    --c-struct: #0F2D99;
+    --c-accent: #F94F86;
+    --c-line: rgba(251, 251, 251, 0.18);
+    --c-ink: #FBFBFB;
+    --c-ink-mute: rgba(251, 251, 251, 0.72);
+    --c-cta-text: #2B1838;
     --hero-img: url('hero-night.jpg');
-    --hero-scrim: linear-gradient(180deg, rgba(43, 24, 56, 0.86) 0%, rgba(15, 45, 153, 0.62) 64%, rgba(43, 24, 56, 0.24) 100%);
-    --hero-scrim-wide: linear-gradient(96deg, rgba(24, 15, 46, 0.90) 0%, rgba(15, 45, 153, 0.56) 46%, rgba(15, 45, 153, 0.08) 78%, rgba(43, 24, 56, 0.0) 100%);
-    --hero-hl: #FF95B8;
-    --hero-hl-bar: #F94F86;
-    --nav-bg: rgba(11, 18, 38, 0.84);
-    --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.26);
-    --shadow-md: 0 14px 32px rgba(0, 0, 0, 0.42);
-    --cta-shadow: 0 8px 20px rgba(249, 79, 134, 0.28);
+    --hero-scrim: linear-gradient(180deg, rgba(43, 24, 56, 0.72) 0%, rgba(15, 45, 153, 0.45) 55%, rgba(43, 24, 56, 0.18) 100%);
+    --hero-scrim-wide: linear-gradient(96deg, rgba(43, 24, 56, 0.86) 0%, rgba(15, 45, 153, 0.44) 46%, rgba(43, 24, 56, 0.04) 80%, rgba(43, 24, 56, 0) 100%);
   }
 
-  * { box-sizing: border-box; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
   html, body { max-width: 100%; overflow-x: clip; scroll-behavior: smooth; }
   body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font: 15px/1.5 "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--c-paper);
+    color: var(--c-ink);
+    font: 15px/1.55 "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
     -webkit-font-smoothing: antialiased;
   }
-  a { color: inherit; }
+  a { color: inherit; text-decoration: none; }
+  button, input, select { font: inherit; color: inherit; }
 
-  .wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding-left: 14px; padding-right: 14px; min-width: 0; }
-
-  /* Sticky Top Navbar */
-  .topbar {
-    position: sticky;
-    top: 0;
-    z-index: 40;
-    background: var(--nav-bg);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    border-bottom: 1px solid var(--line);
-  }
-  .topbar-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    min-height: 58px;
-    min-width: 0;
-  }
-  .brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    text-decoration: none;
-    min-width: 0;
-    flex: 1 1 auto;
-  }
-  .brand img {
-    width: 36px;
-    height: 36px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 2px solid var(--brand);
-    flex-shrink: 0;
-  }
-  .brand-text { display: flex; flex-direction: column; min-width: 0; }
-  .brand-title { font-weight: 800; font-size: 14.5px; letter-spacing: -0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .brand-sub { font-size: 11px; color: var(--mute); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-
-  .nav-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
-  .theme-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    height: 38px;
-    padding: 0 12px;
-    border-radius: 999px;
-    border: 1px solid var(--line);
-    background: var(--card);
-    color: var(--ink);
-    font: 600 13px/1 inherit;
-    cursor: pointer;
-    transition: border-color .15s, transform .15s;
-  }
-  .theme-btn:hover { border-color: var(--brand); transform: translateY(-1px); }
-  .nav-cta {
-    display: none;
-    align-items: center;
-    gap: 6px;
-    height: 38px;
-    padding: 0 14px;
-    border-radius: 999px;
-    background: var(--brand);
-    color: #fff;
-    text-decoration: none;
-    font: 700 13px/1 inherit;
-  }
-
-  .hero-outer { padding-top: 14px; min-width: 0; }
+  /* =========================================================
+     SECTION 0: FULL-BLEED BANNER + INTEGRATED TOP NAVIGATION
+     ========================================================= */
   .hero {
     position: relative;
+    width: 100%;
+    min-height: clamp(440px, 68vh, 620px);
+    background: var(--c-struct);
+    color: #FBFBFB;
     overflow: hidden;
-    border-radius: 22px;
-    background-color: var(--brand-deep);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .hero-bg {
+    position: absolute;
+    inset: -3%;
     background-image: var(--hero-img);
     background-size: cover;
     background-position: right bottom;
-    color: #FFFFFF;
-    padding: 22px 18px 24px;
-    box-shadow: var(--shadow-md);
-    max-width: 100%;
-    min-height: 360px;
-    display: flex;
-    align-items: center;
+    transform-origin: center center;
+    animation: heroDrift 26s ease-in-out infinite alternate;
+    will-change: transform;
   }
-  .hero::before {
+  @keyframes heroDrift {
+    0%   { transform: scale(1.0) translate3d(0, 0, 0); }
+    100% { transform: scale(1.045) translate3d(-1.2%, -0.8%, 0); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-bg { animation: none; inset: 0; }
+  }
+  .hero::after {
     content: "";
     position: absolute;
     inset: 0;
     background: var(--hero-scrim);
     pointer-events: none;
   }
-  .hero-content {
+
+  .hero-inner {
     position: relative;
-    z-index: 1;
+    z-index: 2;
     width: 100%;
-    max-width: 630px;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 18px;
+  }
+
+  /* Integrated transparent navbar inside Section 0 */
+  .hero-nav {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 18px 18px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    border-bottom: 1px solid rgba(251, 251, 251, 0.20);
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
     min-width: 0;
   }
-  .eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 5px 11px;
-    border-radius: 6px;
-    background: rgba(10, 18, 42, 0.34);
-    border: 1px solid rgba(255, 255, 255, 0.24);
-    font-family: "JetBrains Mono", monospace;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    backdrop-filter: blur(8px);
+  .brand img {
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+    border: 1.5px solid #FBFBFB;
+    flex-shrink: 0;
   }
-  .eyebrow-dot {
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: var(--accent);
-    box-shadow: 0 0 0 3px rgba(253, 131, 110, 0.34);
-  }
-  .hero h1 {
-    margin: 14px 0 8px;
-    font-family: "Barlow Condensed", "Bricolage Grotesque", sans-serif;
-    font-size: clamp(38px, 9.5vw, 60px);
-    line-height: 0.96;
+  .brand-word {
+    font-family: "Barlow Condensed", sans-serif;
     font-weight: 800;
-    letter-spacing: -0.01em;
-    text-transform: uppercase;
-    text-shadow: 0 4px 20px rgba(8, 18, 48, 0.32);
-  }
-  .hero h1 .hl {
-    color: var(--hero-hl);
-    display: inline-block;
-    position: relative;
-  }
-  .hero h1 .hl::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: -3px;
-    height: 4px;
-    border-radius: 2px;
-    background: var(--hero-hl-bar);
-  }
-  .hero-subline {
-    margin: 6px 0 10px;
-    font-family: "Bricolage Grotesque", "Be Vietnam Pro", sans-serif;
-    font-size: clamp(16px, 3.6vw, 22px);
-    line-height: 1.2;
-    font-weight: 800;
-    letter-spacing: 0.01em;
-    color: #FFFFFF;
-    text-shadow: 0 2px 12px rgba(8, 18, 48, 0.28);
-  }
-  .hero-lead {
-    margin: 0;
-    font-size: 14px;
-    line-height: 1.55;
-    color: rgba(255, 255, 255, 0.92);
-    max-width: 52ch;
-    text-shadow: 0 1px 10px rgba(8, 18, 48, 0.25);
-  }
-  .hero-btns {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 16px;
-  }
-  .btn-hero-primary {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    min-height: 44px;
-    padding: 0 18px;
-    border-radius: 12px;
-    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-strong) 100%);
-    color: #FFFFFF;
-    text-decoration: none;
-    font-weight: 700;
-    font-size: 14px;
-    box-shadow: var(--cta-shadow);
-    transition: transform .15s;
-  }
-  .btn-hero-primary:hover { transform: translateY(-1px); }
-  .btn-hero-ghost {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 44px;
-    padding: 0 16px;
-    border-radius: 12px;
-    background: rgba(12, 22, 50, 0.32);
-    border: 1px solid rgba(255, 255, 255, 0.30);
-    backdrop-filter: blur(8px);
-    color: #FFFFFF;
-    text-decoration: none;
-    font-weight: 600;
-    font-size: 14px;
-    transition: background .15s;
-  }
-  .btn-hero-ghost:hover { background: rgba(12, 22, 50, 0.50); }
-
-  /* Hairline HUD metrics (không đóng hộp theo chuẩn giao-dien.md) */
-  .hero-hud {
-    margin-top: 18px;
-    padding-top: 14px;
-    border-top: 1px solid rgba(255, 255, 255, 0.26);
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 14px 20px;
-  }
-  .hud-item {
-    display: flex;
-    align-items: baseline;
-    gap: 7px;
-  }
-  .hud-val {
-    font-family: "Oswald", sans-serif;
-    font-variant-numeric: tabular-nums;
-    font-size: 24px;
-    line-height: 1;
-    font-weight: 700;
-    color: #FFFFFF;
-  }
-  .hud-lbl {
-    font-family: "JetBrains Mono", monospace;
-    font-size: 11px;
-    font-weight: 500;
+    font-size: 20px;
     letter-spacing: 0.04em;
     text-transform: uppercase;
-    color: rgba(255, 255, 255, 0.84);
+    white-space: nowrap;
   }
-  .hud-sep {
+  .nav-links {
     display: none;
-    width: 1px;
-    height: 18px;
-    background: rgba(255, 255, 255, 0.28);
+    align-items: center;
+    gap: 24px;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .nav-links a { opacity: 0.85; transition: opacity .15s; }
+  .nav-links a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 5px; }
+
+  .nav-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+  .btn-nav {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 34px;
+    padding: 0 12px;
+    border: 1px solid rgba(251, 251, 251, 0.45);
+    background: rgba(15, 22, 48, 0.22);
+    color: #FBFBFB;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background .15s, border-color .15s;
+  }
+  .btn-nav:hover { background: #FBFBFB; color: #0670E0; border-color: #FBFBFB; }
+  :root[data-theme="dark"] .btn-nav:hover { color: #2B1838; }
+  .btn-nav-tiktok { display: none; }
+
+  /* Banner editorial copy on clean left sky */
+  .hero-stage {
+    padding-top: 34px;
+    padding-bottom: 36px;
+    max-width: 660px;
+  }
+  .hero-kicker {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--c-accent);
+    margin-bottom: 10px;
+  }
+  .hero h1 {
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 800;
+    font-size: clamp(46px, 11vw, 94px);
+    line-height: 0.90;
+    letter-spacing: -0.015em;
+    text-transform: uppercase;
+    color: #FBFBFB;
+  }
+  .hero h1 .hl { color: var(--c-accent); }
+  .hero-desc {
+    margin-top: 16px;
+    max-width: 46ch;
+    font-size: 15px;
+    line-height: 1.55;
+    color: rgba(251, 251, 251, 0.90);
+  }
+  .hero-actions {
+    margin-top: 22px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .btn-solid {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 20px;
+    background: var(--c-accent);
+    color: var(--c-cta-text);
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    transition: opacity .15s;
+  }
+  .btn-solid:hover { opacity: 0.90; }
+  .btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 18px;
+    border: 1.5px solid rgba(251, 251, 251, 0.65);
+    background: rgba(10, 18, 42, 0.16);
+    color: #FBFBFB;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    transition: background .15s, color .15s;
+  }
+  .btn-outline:hover { background: #FBFBFB; color: #0670E0; }
+  :root[data-theme="dark"] .btn-outline:hover { color: #2B1838; }
+
+  /* Bottom hairline strip anchored cleanly on Section 0 */
+  .hero-foot {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    border-top: 1px solid rgba(251, 251, 251, 0.22);
+    background: rgba(8, 16, 40, 0.18);
+  }
+  .hero-foot-inner {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 11px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: rgba(251, 251, 251, 0.86);
   }
 
-  /* Filter & Search Controls */
-  .controls {
-    margin-top: 16px;
-    margin-bottom: 14px;
+  /* =========================================================
+     DIRECTORY SECTION: FLAT HAIRLINE ARCHITECTURE (NO CARD SLOP)
+     ========================================================= */
+  .shell {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    border-left: 1px solid var(--c-line);
+    border-right: 1px solid var(--c-line);
+  }
+
+  .toolbar {
     display: flex;
     flex-direction: column;
-    gap: 10px;
-    min-width: 0;
-    max-width: 100%;
+    border-bottom: 1px solid var(--c-line);
   }
-  .controls > * { min-width: 0; max-width: 100%; }
-  .search-row {
+  .search-strip {
     display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-    align-items: center;
+    flex-direction: column;
+    border-bottom: 1px solid var(--c-line);
   }
-  .search-wrap {
+  .search-box {
+    display: flex;
+    align-items: center;
     position: relative;
-    flex: 1 1 240px;
+    flex: 1 1 auto;
     min-width: 0;
-    display: flex;
-    align-items: center;
   }
-  .search-ico {
-    position: absolute;
-    left: 14px;
-    color: var(--mute);
-    pointer-events: none;
+  .search-prefix {
+    padding-left: 18px;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--c-accent);
+    user-select: none;
   }
   #q {
     width: 100%;
     min-width: 0;
-    height: 46px;
-    padding: 0 40px 0 40px;
-    border-radius: 14px;
-    border: 1.5px solid var(--line);
-    background: var(--card);
-    color: var(--ink);
-    font: 500 15px/1 inherit;
-    box-shadow: var(--shadow-sm);
+    height: 50px;
+    padding: 0 38px 0 10px;
+    border: none;
+    background: transparent;
     outline: none;
-    transition: border-color .15s, box-shadow .15s;
+    font-size: 14.5px;
+    color: var(--c-ink);
   }
-  #q:focus {
-    border-color: var(--brand);
-    box-shadow: 0 0 0 4px rgba(6, 112, 224, 0.12);
-  }
+  #q::placeholder { color: var(--c-ink-mute); }
   .clear-btn {
     position: absolute;
-    right: 10px;
-    width: 30px;
-    height: 30px;
-    border: none;
-    border-radius: 50%;
-    background: var(--bg-soft);
-    color: var(--mute);
-    font-weight: 700;
+    right: 12px;
+    background: transparent;
+    border: 1px solid var(--c-line);
+    color: var(--c-ink);
+    width: 26px;
+    height: 26px;
+    font-size: 14px;
     cursor: pointer;
     display: none;
     place-items: center;
   }
   .clear-btn.show { display: grid; }
-  .sort-select {
-    width: 100%;
+
+  .sort-sel {
     height: 46px;
-    padding: 0 14px;
-    border-radius: 14px;
-    border: 1.5px solid var(--line);
-    background: var(--card);
-    color: var(--ink);
-    font: 600 14px/1 inherit;
-    cursor: pointer;
-    flex: 0 0 auto;
-  }
-
-  .filter-bar {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    width: 100%;
-    max-width: 100%;
-    overflow-x: auto;
-    padding-bottom: 4px;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
-  }
-  .filter-bar::-webkit-scrollbar { display: none; }
-  .pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    flex: 0 0 auto;
-    min-height: 38px;
-    padding: 0 13px;
-    border-radius: 999px;
-    border: 1px solid var(--line);
-    background: var(--card);
-    color: var(--mute);
-    font: 600 13px/1 inherit;
-    cursor: pointer;
-    transition: all .15s;
-    white-space: nowrap;
-  }
-  .pill span {
-    padding: 2px 7px;
-    border-radius: 999px;
-    background: var(--bg-soft);
-    color: var(--ink);
-    font-size: 11px;
+    padding: 0 18px;
+    border: none;
+    border-top: 1px solid var(--c-line);
+    background: transparent;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12px;
     font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--c-ink);
+    cursor: pointer;
+    outline: none;
   }
-  .pill:hover { border-color: var(--brand); color: var(--ink); }
-  .pill.active {
-    background: #0670E0;
-    border-color: #0670E0;
-    color: #FFFFFF;
+  .sort-sel option { background: var(--c-paper); color: var(--c-ink); }
+
+  .tabs-bar {
+    display: flex;
+    align-items: stretch;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
   }
-  .pill.active span {
-    background: rgba(255, 255, 255, 0.22);
-    color: #FFFFFF;
+  .tabs-bar::-webkit-scrollbar { display: none; }
+  .tab {
+    flex: 0 0 auto;
+    background: transparent;
+    border: none;
+    border-right: 1px solid var(--c-line);
+    border-bottom: 2px solid transparent;
+    padding: 13px 16px;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--c-ink-mute);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: color .15s, border-color .15s;
+  }
+  .tab sub { font-size: 10px; vertical-align: baseline; opacity: 0.75; }
+  .tab:hover { color: var(--c-ink); }
+  .tab.active {
+    color: var(--c-ink);
+    font-weight: 700;
+    border-bottom-color: var(--c-accent);
   }
 
-  .result-meta {
+  .status-bar {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 8px;
-    font-size: 13px;
-    color: var(--mute);
-    margin-bottom: 12px;
+    padding: 10px 18px;
+    border-bottom: 1px solid var(--c-line);
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--c-ink-mute);
   }
-  .desktop-tip { display: none; }
+  .tip-kbd { display: none; }
 
-  /* Product Grid (Responsive Mobile -> Tablet -> Laptop) */
-  #ds {
-    list-style: none;
-    margin: 0;
-    padding: 0;
+  /* Hairline Grid (Mobile 1 col -> Tablet 2 cols -> Laptop 3 cols) */
+  .grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
-    gap: 14px;
-    min-width: 0;
   }
-  .card {
+  .cell {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    gap: 12px;
+    gap: 14px;
+    padding: 20px 18px;
+    border-bottom: 1px solid var(--c-line);
     min-width: 0;
-    max-width: 100%;
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    padding: 15px;
-    box-shadow: var(--shadow-sm);
-    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    transition: background-color .15s;
   }
-  .card:hover {
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-md);
-    border-color: rgba(6, 112, 224, 0.45);
-    background: var(--card-hover);
+  .cell:hover { background: rgba(6, 112, 224, 0.035); }
+  :root[data-theme="dark"] .cell:hover { background: rgba(15, 45, 153, 0.24); }
+
+  .cell-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
   }
-  .card-top {
+  .cell-num {
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 800;
+    font-size: 26px;
+    line-height: 1;
+    color: var(--c-struct);
+    letter-spacing: 0.01em;
+  }
+  :root[data-theme="dark"] .cell-num { color: var(--c-accent); }
+  .cell-meta {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--c-ink-mute);
+    text-align: right;
+  }
+
+  .cell-body { flex: 1; }
+  .cell-body h2 {
+    font-size: 16px;
+    line-height: 1.42;
+    font-weight: 700;
+    color: var(--c-ink);
+  }
+  .cell-note {
+    margin-top: 10px;
+    padding-left: 10px;
+    border-left: 2px solid var(--c-accent);
+    font-size: 13px;
+    line-height: 1.45;
+    color: var(--c-ink-mute);
+  }
+
+  .cell-foot {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 4px;
+  }
+  .cta-buy {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 8px;
-    flex-wrap: wrap;
-  }
-  .badge-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-  .so {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 46px;
-    height: 30px;
-    padding: 0 10px;
-    border-radius: 9px;
-    background: var(--brand-soft);
-    color: var(--brand);
-    font-weight: 800;
-    font-size: 14px;
-    letter-spacing: -0.01em;
-  }
-  .cat-pill {
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--mute);
-    background: var(--bg-soft);
-    padding: 4px 9px;
-    border-radius: 8px;
-  }
-  .long-pill {
-    font-size: 11px;
-    font-weight: 700;
-    color: var(--accent-ink);
-    background: var(--accent-soft);
-    padding: 4px 8px;
-    border-radius: 8px;
-  }
-  .card-body { flex: 1; }
-  .card-body h2 {
-    margin: 0;
-    font-size: 16px;
-    line-height: 1.4;
-    font-weight: 700;
-    color: var(--ink);
-  }
-  .ghi {
-    margin: 8px 0 0;
-    padding: 8px 10px;
-    border-radius: 10px;
-    background: var(--accent-soft);
-    color: var(--accent-ink);
-    font-size: 12.5px;
-    line-height: 1.4;
-    font-weight: 500;
-  }
-  .ghi span { font-weight: 800; }
-
-  .card-foot { display: flex; flex-direction: column; gap: 10px; }
-  .mua {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 7px;
-    min-height: 44px;
+    min-height: 42px;
     padding: 0 14px;
-    border-radius: 12px;
-    text-decoration: none;
-    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-strong) 100%);
-    color: #FFFFFF;
+    background: var(--c-accent);
+    color: var(--c-cta-text);
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12px;
     font-weight: 700;
-    font-size: 14px;
-    box-shadow: var(--cta-shadow);
-    transition: transform .15s, filter .15s;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    transition: opacity .15s;
   }
-  .mua:hover { transform: translateY(-1px); filter: brightness(1.04); }
+  .cta-buy:hover { opacity: 0.88; }
 
-  .vid {
+  .cell-videos {
     display: flex;
     flex-wrap: wrap;
-    gap: 6px;
-  }
-  .vchip {
-    display: inline-flex;
     align-items: center;
-    padding: 5px 10px;
-    border-radius: 8px;
-    border: 1px solid var(--line);
-    background: var(--bg-soft);
-    color: var(--mute);
-    text-decoration: none;
-    font-size: 12px;
-    font-weight: 600;
-    transition: border-color .15s, color .15s;
+    gap: 7px;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px;
+    color: var(--c-ink-mute);
   }
-  .vchip:hover { border-color: var(--brand); color: var(--brand); }
-  .vchip-long { border-color: rgba(6, 112, 224, 0.35); color: var(--brand); background: var(--brand-soft); }
+  .vlink { text-transform: uppercase; letter-spacing: 0.03em; }
+  .vlink:hover { color: var(--c-ink); text-decoration: underline; text-underline-offset: 4px; }
+  .vlink-long { color: var(--c-struct); font-weight: 700; }
+  :root[data-theme="dark"] .vlink-long { color: #FBFBFB; }
+  .vsep { opacity: 0.4; }
 
-  .empty-state {
+  .empty {
     display: none;
+    padding: 48px 18px;
     text-align: center;
-    padding: 40px 20px;
-    border-radius: 18px;
-    background: var(--card);
-    border: 1px dashed var(--line);
-    margin-top: 12px;
+    border-bottom: 1px solid var(--c-line);
   }
-  .empty-state.show { display: block; }
-  .empty-state p { margin: 0 0 14px; color: var(--mute); }
-  .reset-btn {
+  .empty.show { display: block; }
+  .empty p { margin-bottom: 16px; color: var(--c-ink-mute); }
+  .btn-reset {
     min-height: 40px;
-    padding: 0 16px;
-    border-radius: 10px;
-    border: none;
-    background: var(--brand);
-    color: #fff;
-    font: 700 13px/1 inherit;
+    padding: 0 18px;
+    border: 1px solid var(--c-ink);
+    background: transparent;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
     cursor: pointer;
   }
+  .btn-reset:hover { background: var(--c-ink); color: var(--c-paper); }
 
   footer {
-    margin-top: 36px;
-    padding: 20px 0 36px;
-    border-top: 1px solid var(--line);
+    padding: 20px 18px 28px;
     display: flex;
     flex-direction: column;
-    gap: 8px;
-    font-size: 12.5px;
-    color: var(--mute);
-    text-align: center;
+    gap: 6px;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 0.03em;
+    color: var(--c-ink-mute);
   }
 
-  /* Tablet: 2 columns */
+  /* Tablet >= 640px (2 columns hairline) */
   @media (min-width: 640px) {
-    .wrap { padding-left: 24px; padding-right: 24px; }
-    .hero { padding: 30px 32px; background-position: center bottom; min-height: 390px; }
-    .hero::before { background: var(--hero-scrim-wide); }
-    .hud-sep { display: block; }
-    .nav-cta { display: inline-flex; }
-    .sort-select { width: auto; height: 48px; }
-    #q { height: 48px; }
-    .desktop-tip { display: inline; }
-    #ds { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-    .filter-bar { flex-wrap: wrap; overflow-x: visible; }
+    .hero-nav, .hero-inner, .hero-foot-inner { padding-left: 28px; padding-right: 28px; }
+    .hero::after { background: var(--hero-scrim-wide); }
+    .hero-stage { padding-top: 44px; padding-bottom: 48px; }
+    .btn-nav-tiktok { display: inline-flex; }
+    .search-strip { flex-direction: row; align-items: stretch; }
+    .sort-sel { border-top: none; border-left: 1px solid var(--c-line); height: 50px; width: 260px; flex-shrink: 0; }
+    .tip-kbd { display: inline; }
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cell { padding: 24px 24px; border-right: 1px solid var(--c-line); }
+    .cell:nth-child(2n) { border-right: none; }
+    .status-bar, footer { padding-left: 24px; padding-right: 24px; }
   }
 
-  /* Laptop / Desktop: 3 columns + full scenic hero */
+  /* Laptop >= 1024px (3 columns hairline + full editorial navigation) */
   @media (min-width: 1024px) {
-    .hero { padding: 42px 44px; border-radius: 26px; min-height: 430px; }
-    .hero-lead { font-size: 15px; }
-    .hud-val { font-size: 28px; }
-    #ds { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-    footer { flex-direction: row; justify-content: space-between; text-align: left; }
+    .hero { min-height: clamp(500px, 72vh, 650px); }
+    .hero-nav, .hero-inner, .hero-foot-inner { padding-left: 40px; padding-right: 40px; }
+    .nav-links { display: flex; }
+    .hero-stage { padding-top: 56px; padding-bottom: 64px; }
+    .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .cell { padding: 28px 28px; border-right: 1px solid var(--c-line); }
+    .cell:nth-child(2n) { border-right: 1px solid var(--c-line); }
+    .cell:nth-child(3n) { border-right: none; }
+    .status-bar, footer { padding-left: 28px; padding-right: 28px; }
+    footer { flex-direction: row; justify-content: space-between; }
   }
 </style>
 </head>
 <body>
-<header class="topbar">
-  <div class="wrap topbar-inner">
-    <a class="brand" href="#top">
-      <img src="avatar.png" alt="Avatar Review Đáng Tiền" width="38" height="38">
-      <div class="brand-text">
-        <span class="brand-title">Review Đáng Tiền</span>
-        <span class="brand-sub">Đối chiếu thông số hãng · Link Shopee sạch</span>
-      </div>
+
+<section class="hero" aria-label="Banner Review Đáng Tiền">
+  <div class="hero-bg" aria-hidden="true"></div>
+
+  <header class="hero-nav">
+    <a class="brand" href="#">
+      <img src="avatar.png" alt="" width="30" height="30">
+      <span class="brand-word">Review Đáng Tiền</span>
     </a>
-    <div class="nav-actions">
-      <button type="button" id="themeBtn" class="theme-btn" aria-label="Đổi giao diện Sáng/Tối">
-        <span id="themeIcon">◐</span>
-        <span id="themeLabel">Giao diện</span>
-      </button>
-      <a class="nav-cta" href="#danh-sach">Xem 17 sản phẩm</a>
+    <nav class="nav-links" aria-label="Điều hướng nhanh">
+      <a href="#danh-muc" data-jump="all">Tất cả (17)</a>
+      <a href="#danh-muc" data-jump="smart-home">Nhà thông minh</a>
+      <a href="#danh-muc" data-jump="desk-tech">Bàn làm việc</a>
+      <a href="#danh-muc" data-jump="power-connect">Sạc &amp; Kết nối</a>
+    </nav>
+    <div class="nav-right">
+      <button type="button" id="themeBtn" class="btn-nav">Tự động</button>
+      <a class="btn-nav btn-nav-tiktok" href="https://www.tiktok.com/@review.dangtien" target="_blank" rel="noopener">TikTok ↗</a>
+    </div>
+  </header>
+
+  <div class="hero-inner">
+    <div class="hero-stage">
+      <p class="hero-kicker">Số trên video · Số tại đây</p>
+      <h1>CHỌN ĐÚNG.<br><span class="hl">ĐÁNG TIỀN.</span></h1>
+      <p class="hero-desc">Mục lục sản phẩm công nghệ &amp; gia dụng đã kiểm tra thông số hãng. Gõ số bài để mở đúng phân loại trên Shopee.</p>
+      <div class="hero-actions">
+        <a class="btn-solid" href="#q">Tìm số bài (17) ↓</a>
+        <a class="btn-outline" href="#danh-muc" id="jumpLong">Bài có Video 16:9 (5)</a>
+      </div>
     </div>
   </div>
-</header>
 
-<main id="top" class="wrap">
-  <section class="hero-outer" aria-label="Giới thiệu kênh">
-    <div class="hero">
-      <div class="hero-content">
-        <span class="eyebrow"><span class="eyebrow-dot"></span> SỐ TRÊN VIDEO // SỐ TẠI ĐÂY</span>
-        <h1>CHỌN ĐÚNG MÓN <span class="hl">ĐÁNG TIỀN.</span></h1>
-        <p class="hero-subline">KHÔNG MUA NHẦM BẢN.</p>
-        <p class="hero-lead">Tổng hợp các sản phẩm công nghệ &amp; gia dụng đã kiểm tra thông số từ website chính hãng. Gõ số bài (ví dụ <strong>#50</strong>) hoặc lọc theo nhóm để mở đúng phân loại trên Shopee.</p>
-        <div class="hero-btns">
-          <a class="btn-hero-primary" href="#q">Tìm theo số bài ngay</a>
-          <a class="btn-hero-ghost" href="https://www.tiktok.com/@review.dangtien" target="_blank" rel="noopener">TikTok @review.dangtien</a>
-        </div>
-        <div class="hero-hud" aria-label="Thống kê danh mục">
-          <div class="hud-item">
-            <span class="hud-val">17</span>
-            <span class="hud-lbl">Sản phẩm</span>
-          </div>
-          <span class="hud-sep" aria-hidden="true"></span>
-          <div class="hud-item">
-            <span class="hud-val">05</span>
-            <span class="hud-lbl">Video 16:9</span>
-          </div>
-          <span class="hud-sep" aria-hidden="true"></span>
-          <div class="hud-item">
-            <span class="hud-val">100%</span>
-            <span class="hud-lbl">Đối chiếu hãng</span>
-          </div>
-        </div>
-      </div>
+  <div class="hero-foot">
+    <div class="hero-foot-inner">
+      <span>Đối chiếu thông số hãng trước khi lên link</span>
+      <span>Index #02 — #57</span>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="danh-sach" class="controls" aria-label="Tìm kiếm và lọc sản phẩm">
-    <div class="search-row">
-      <div class="search-wrap">
-        <svg class="search-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-        <input id="q" type="search" placeholder="Tìm số bài (#50, #23) hoặc tên sản phẩm…" aria-label="Tìm sản phẩm">
-        <button type="button" id="clearBtn" class="clear-btn" aria-label="Xóa từ khóa">×</button>
+<main id="danh-muc" class="shell">
+  <section class="toolbar" aria-label="Tìm kiếm và lọc">
+    <div class="search-strip">
+      <div class="search-box">
+        <span class="search-prefix" aria-hidden="true">/</span>
+        <input id="q" type="search" placeholder="Gõ số bài (#50, #23) hoặc tên sản phẩm…" aria-label="Tìm sản phẩm">
+        <button type="button" id="clearBtn" class="clear-btn" aria-label="Xóa">×</button>
       </div>
-      <select id="sortSel" class="sort-select" aria-label="Sắp xếp danh sách">
-        <option value="desc">Mới nhất (số lớn → nhỏ)</option>
-        <option value="asc">Cũ đến mới (số nhỏ → lớn)</option>
-        <option value="long">Chỉ hiện bài có Video 16:9</option>
+      <select id="sortSel" class="sort-sel" aria-label="Sắp xếp">
+        <option value="desc">Sắp xếp: Mới nhất</option>
+        <option value="asc">Sắp xếp: Số nhỏ → lớn</option>
+        <option value="long">Lọc: Có Video 16:9</option>
       </select>
     </div>
 
-    <div class="filter-bar" role="tablist" aria-label="Nhóm sản phẩm">
-      <button type="button" class="pill active" data-filter="all">Tất cả <span>17</span></button>
-      <button type="button" class="pill" data-filter="smart-home">Camera &amp; Nhà thông minh <span>3</span></button><button type="button" class="pill" data-filter="desk-tech">Bàn làm việc &amp; Gaming <span>3</span></button><button type="button" class="pill" data-filter="home-living">Gia dụng &amp; Thú cưng <span>6</span></button><button type="button" class="pill" data-filter="power-connect">Sạc, Pin &amp; Kết nối <span>5</span></button>
+    <div class="tabs-bar" role="tablist" aria-label="Nhóm sản phẩm">
+      <button type="button" class="tab active" data-filter="all">Tất cả <sub>17</sub></button>
+      <button type="button" class="tab" data-filter="smart-home">Nhà thông minh <sub>3</sub></button><button type="button" class="tab" data-filter="desk-tech">Bàn làm việc <sub>3</sub></button><button type="button" class="tab" data-filter="home-living">Gia dụng <sub>6</sub></button><button type="button" class="tab" data-filter="power-connect">Sạc &amp; Kết nối <sub>5</sub></button>
     </div>
   </section>
 
-  <div class="result-meta">
-    <span id="countText">Đang hiển thị 17 sản phẩm</span>
-    <span class="desktop-tip">Mẹo: Nhấn phím "/" để tìm nhanh</span>
+  <div class="status-bar">
+    <span id="countText">17 / 17 sản phẩm</span>
+    <span class="tip-kbd">Phím "/" tìm nhanh</span>
   </div>
 
-  <ul id="ds">
-    <li class="card" data-nn="57" data-cat="power-connect" data-long="0" data-q="57 #57 pin dự phòng xiaomi 10000mah 22,5w sạc, pin &amp; kết nối">
-      <div class="card-top">
-        <div class="badge-row">
-          <span class="so">#57</span>
-          <span class="cat-pill">Sạc, Pin &amp; Kết nối</span>
-        </div>
-        
+  <div id="ds" class="grid">
+    <article class="cell" data-nn="57" data-cat="power-connect" data-long="0" data-q="57 #57 pin dự phòng xiaomi 10000mah 22,5w sạc &amp; kết nối">
+      <div class="cell-head">
+        <span class="cell-num">#57</span>
+        <span class="cell-meta">Sạc &amp; Kết nối</span>
       </div>
-      <div class="card-body">
+      <div class="cell-body">
         <h2>Pin dự phòng Xiaomi 10000mAh 22,5W</h2>
-        <p class="ghi"><span>Lưu ý:</span> Nhớ chọn phân loại Gen 4 22.5W khi đặt (bản Lite và bản sạc không dây là loại khác nhé)</p>
+        <p class="cell-note">Nhớ chọn phân loại Gen 4 22.5W khi đặt (bản Lite và bản sạc không dây là loại khác nhé)</p>
       </div>
-      <div class="card-foot">
-        <a class="mua" href="https://s.shopee.vn/8AY2elwpSE" target="_blank" rel="nofollow sponsored noopener">
-          <span>Xem giá trên Shopee</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+      <div class="cell-foot">
+        <a class="cta-buy" href="https://s.shopee.vn/8AY2elwpSE" target="_blank" rel="nofollow sponsored noopener">
+          <span>Xem giá Shopee</span>
+          <span aria-hidden="true">↗</span>
         </a>
-        <div class="vid"><a class="vchip" href="https://www.tiktok.com/@review.dangtien/video/7714676934524914962" target="_blank" rel="noopener">TikTok</a><a class="vchip" href="https://youtube.com/shorts/koLF9ifHulk" target="_blank" rel="noopener">Shorts</a><a class="vchip" href="https://www.facebook.com/reel/2714170012387934/" target="_blank" rel="noopener">Facebook</a></div>
+        <nav class="cell-videos" aria-label="Video sản phẩm"><a class="vlink" href="https://www.tiktok.com/@review.dangtien/video/7714676934524914962" target="_blank" rel="noopener">TikTok</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://youtube.com/shorts/koLF9ifHulk" target="_blank" rel="noopener">Shorts</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.facebook.com/reel/2714170012387934/" target="_blank" rel="noopener">Facebook</a></nav>
       </div>
-    </li>
-    <li class="card" data-nn="55" data-cat="power-connect" data-long="0" data-q="55 #55 kích sóng wifi tp-link re315 sạc, pin &amp; kết nối">
-      <div class="card-top">
-        <div class="badge-row">
-          <span class="so">#55</span>
-          <span class="cat-pill">Sạc, Pin &amp; Kết nối</span>
-        </div>
-        
+    </article>
+    <article class="cell" data-nn="55" data-cat="power-connect" data-long="0" data-q="55 #55 kích sóng wifi tp-link re315 sạc &amp; kết nối">
+      <div class="cell-head">
+        <span class="cell-num">#55</span>
+        <span class="cell-meta">Sạc &amp; Kết nối</span>
       </div>
-      <div class="card-body">
+      <div class="cell-body">
         <h2>Kích sóng wifi TP-Link RE315</h2>
         
       </div>
-      <div class="card-foot">
-        <a class="mua" href="https://s.shopee.vn/3g5dISwYAg" target="_blank" rel="nofollow sponsored noopener">
-          <span>Xem giá trên Shopee</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+      <div class="cell-foot">
+        <a class="cta-buy" href="https://s.shopee.vn/3g5dISwYAg" target="_blank" rel="nofollow sponsored noopener">
+          <span>Xem giá Shopee</span>
+          <span aria-hidden="true">↗</span>
         </a>
-        <div class="vid"><a class="vchip" href="https://youtube.com/shorts/U8jtQXTyLe4" target="_blank" rel="noopener">Shorts</a><a class="vchip" href="https://www.facebook.com/reel/1884643052741134/" target="_blank" rel="noopener">Facebook</a></div>
+        <nav class="cell-videos" aria-label="Video sản phẩm"><a class="vlink" href="https://youtube.com/shorts/U8jtQXTyLe4" target="_blank" rel="noopener">Shorts</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.facebook.com/reel/1884643052741134/" target="_blank" rel="noopener">Facebook</a></nav>
       </div>
-    </li>
-    <li class="card" data-nn="50" data-cat="desk-tech" data-long="1" data-q="50 #50 đèn treo màn hình xiaomi mi computer monitor light bar (bản quốc tế mjgjd01yl) bàn làm việc &amp; gaming">
-      <div class="card-top">
-        <div class="badge-row">
-          <span class="so">#50</span>
-          <span class="cat-pill">Bàn làm việc &amp; Gaming</span>
-        </div>
-        <span class="long-pill">Có video 16:9</span>
+    </article>
+    <article class="cell" data-nn="50" data-cat="desk-tech" data-long="1" data-q="50 #50 đèn treo màn hình xiaomi mi computer monitor light bar (bản quốc tế mjgjd01yl) bàn làm việc">
+      <div class="cell-head">
+        <span class="cell-num">#50</span>
+        <span class="cell-meta">Bàn làm việc · VIDEO 16:9</span>
       </div>
-      <div class="card-body">
+      <div class="cell-body">
         <h2>Đèn treo màn hình Xiaomi Mi Computer Monitor Light Bar (Bản quốc tế MJGJD01YL)</h2>
         
       </div>
-      <div class="card-foot">
-        <a class="mua" href="https://s.shopee.vn/80EcSH1cgu" target="_blank" rel="nofollow sponsored noopener">
-          <span>Xem giá trên Shopee</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+      <div class="cell-foot">
+        <a class="cta-buy" href="https://s.shopee.vn/80EcSH1cgu" target="_blank" rel="nofollow sponsored noopener">
+          <span>Xem giá Shopee</span>
+          <span aria-hidden="true">↗</span>
         </a>
-        <div class="vid"><a class="vchip vchip-long" href="https://youtu.be/0Y3n6Hs59p8" target="_blank" rel="noopener">YouTube Dài</a><a class="vchip" href="https://www.tiktok.com/@review.dangtien/video/7715259829429783828" target="_blank" rel="noopener">TikTok</a><a class="vchip" href="https://youtube.com/shorts/AytwnauIbjg" target="_blank" rel="noopener">Shorts</a><a class="vchip" href="https://www.facebook.com/reel/1722982046061643/" target="_blank" rel="noopener">Facebook</a></div>
+        <nav class="cell-videos" aria-label="Video sản phẩm"><a class="vlink vlink-long" href="https://youtu.be/0Y3n6Hs59p8" target="_blank" rel="noopener">YouTube 16:9</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.tiktok.com/@review.dangtien/video/7715259829429783828" target="_blank" rel="noopener">TikTok</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://youtube.com/shorts/AytwnauIbjg" target="_blank" rel="noopener">Shorts</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.facebook.com/reel/1722982046061643/" target="_blank" rel="noopener">Facebook</a></nav>
       </div>
-    </li>
-    <li class="card" data-nn="47" data-cat="smart-home" data-long="0" data-q="47 #47 nhiệt ẩm kế xiaomi mijia 2 camera &amp; nhà thông minh">
-      <div class="card-top">
-        <div class="badge-row">
-          <span class="so">#47</span>
-          <span class="cat-pill">Camera &amp; Nhà thông minh</span>
-        </div>
-        
+    </article>
+    <article class="cell" data-nn="47" data-cat="smart-home" data-long="0" data-q="47 #47 nhiệt ẩm kế xiaomi mijia 2 nhà thông minh">
+      <div class="cell-head">
+        <span class="cell-num">#47</span>
+        <span class="cell-meta">Nhà thông minh</span>
       </div>
-      <div class="card-body">
+      <div class="cell-body">
         <h2>Nhiệt ẩm kế Xiaomi Mijia 2</h2>
         
       </div>
-      <div class="card-foot">
-        <a class="mua" href="https://s.shopee.vn/2LaFhlmJ0L" target="_blank" rel="nofollow sponsored noopener">
-          <span>Xem giá trên Shopee</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+      <div class="cell-foot">
+        <a class="cta-buy" href="https://s.shopee.vn/2LaFhlmJ0L" target="_blank" rel="nofollow sponsored noopener">
+          <span>Xem giá Shopee</span>
+          <span aria-hidden="true">↗</span>
         </a>
-        <div class="vid"><a class="vchip" href="https://youtube.com/shorts/v8sg18qGD-g" target="_blank" rel="noopener">Shorts</a><a class="vchip" href="https://www.facebook.com/reel/1205217778669233/" target="_blank" rel="noopener">Facebook</a></div>
+        <nav class="cell-videos" aria-label="Video sản phẩm"><a class="vlink" href="https://youtube.com/shorts/v8sg18qGD-g" target="_blank" rel="noopener">Shorts</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.facebook.com/reel/1205217778669233/" target="_blank" rel="noopener">Facebook</a></nav>
       </div>
-    </li>
-    <li class="card" data-nn="41" data-cat="smart-home" data-long="0" data-q="41 #41 camera wi-fi tp-link tapo c200 (chính hãng tp-link việt nam) camera &amp; nhà thông minh">
-      <div class="card-top">
-        <div class="badge-row">
-          <span class="so">#41</span>
-          <span class="cat-pill">Camera &amp; Nhà thông minh</span>
-        </div>
-        
+    </article>
+    <article class="cell" data-nn="41" data-cat="smart-home" data-long="0" data-q="41 #41 camera wi-fi tp-link tapo c200 (chính hãng tp-link việt nam) nhà thông minh">
+      <div class="cell-head">
+        <span class="cell-num">#41</span>
+        <span class="cell-meta">Nhà thông minh</span>
       </div>
-      <div class="card-body">
+      <div class="cell-body">
         <h2>Camera Wi-Fi TP-Link Tapo C200 (chính hãng TP-Link Việt Nam)</h2>
         
       </div>
-      <div class="card-foot">
-        <a class="mua" href="https://s.shopee.vn/9079dv7CVY" target="_blank" rel="nofollow sponsored noopener">
-          <span>Xem giá trên Shopee</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+      <div class="cell-foot">
+        <a class="cta-buy" href="https://s.shopee.vn/9079dv7CVY" target="_blank" rel="nofollow sponsored noopener">
+          <span>Xem giá Shopee</span>
+          <span aria-hidden="true">↗</span>
         </a>
-        <div class="vid"><a class="vchip" href="https://youtube.com/shorts/Hv1MEonC1hw" target="_blank" rel="noopener">Shorts</a><a class="vchip" href="https://www.facebook.com/reel/2687409778362099/" target="_blank" rel="noopener">Facebook</a></div>
+        <nav class="cell-videos" aria-label="Video sản phẩm"><a class="vlink" href="https://youtube.com/shorts/Hv1MEonC1hw" target="_blank" rel="noopener">Shorts</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.facebook.com/reel/2687409778362099/" target="_blank" rel="noopener">Facebook</a></nav>
       </div>
-    </li>
-    <li class="card" data-nn="23" data-cat="power-connect" data-long="0" data-q="23 #23 củ sạc nhanh ugreen nexode robot uno (chọn đúng phân loại 65w 2c+1a) sạc, pin &amp; kết nối">
-      <div class="card-top">
-        <div class="badge-row">
-          <span class="so">#23</span>
-          <span class="cat-pill">Sạc, Pin &amp; Kết nối</span>
-        </div>
-        
+    </article>
+    <article class="cell" data-nn="23" data-cat="power-connect" data-long="0" data-q="23 #23 củ sạc nhanh ugreen nexode robot uno (chọn đúng phân loại 65w 2c+1a) sạc &amp; kết nối">
+      <div class="cell-head">
+        <span class="cell-num">#23</span>
+        <span class="cell-meta">Sạc &amp; Kết nối</span>
       </div>
-      <div class="card-body">
+      <div class="cell-body">
         <h2>Củ sạc nhanh Ugreen Nexode Robot Uno (chọn đúng phân loại 65W 2C+1A)</h2>
         
       </div>
-      <div class="card-foot">
-        <a class="mua" href="https://s.shopee.vn/8fUJEuRuxp" target="_blank" rel="nofollow sponsored noopener">
-          <span>Xem giá trên Shopee</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+      <div class="cell-foot">
+        <a class="cta-buy" href="https://s.shopee.vn/8fUJEuRuxp" target="_blank" rel="nofollow sponsored noopener">
+          <span>Xem giá Shopee</span>
+          <span aria-hidden="true">↗</span>
         </a>
-        <div class="vid"><a class="vchip" href="https://www.tiktok.com/@review.dangtien/video/7715307133612363028" target="_blank" rel="noopener">TikTok</a><a class="vchip" href="https://youtube.com/shorts/Z9p8VU00bTc" target="_blank" rel="noopener">Shorts</a><a class="vchip" href="https://www.facebook.com/reel/2257783451474369/" target="_blank" rel="noopener">Facebook</a></div>
+        <nav class="cell-videos" aria-label="Video sản phẩm"><a class="vlink" href="https://www.tiktok.com/@review.dangtien/video/7715307133612363028" target="_blank" rel="noopener">TikTok</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://youtube.com/shorts/Z9p8VU00bTc" target="_blank" rel="noopener">Shorts</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.facebook.com/reel/2257783451474369/" target="_blank" rel="noopener">Facebook</a></nav>
       </div>
-    </li>
-    <li class="card" data-nn="19" data-cat="home-living" data-long="0" data-q="19 #19 máy cho thú cưng ăn thông minh xiaomi smart pet food feeder 2 (bản eu 5l · bát thép 304) gia dụng &amp; thú cưng">
-      <div class="card-top">
-        <div class="badge-row">
-          <span class="so">#19</span>
-          <span class="cat-pill">Gia dụng &amp; Thú cưng</span>
-        </div>
-        
+    </article>
+    <article class="cell" data-nn="19" data-cat="home-living" data-long="0" data-q="19 #19 máy cho thú cưng ăn thông minh xiaomi smart pet food feeder 2 (bản eu 5l · bát thép 304) gia dụng">
+      <div class="cell-head">
+        <span class="cell-num">#19</span>
+        <span class="cell-meta">Gia dụng</span>
       </div>
-      <div class="card-body">
+      <div class="cell-body">
         <h2>Máy cho thú cưng ăn thông minh Xiaomi Smart Pet Food Feeder 2 (bản EU 5L · bát thép 304)</h2>
         
       </div>
-      <div class="card-foot">
-        <a class="mua" href="https://s.shopee.vn/4VekGjL1kv" target="_blank" rel="nofollow sponsored noopener">
-          <span>Xem giá trên Shopee</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+      <div class="cell-foot">
+        <a class="cta-buy" href="https://s.shopee.vn/4VekGjL1kv" target="_blank" rel="nofollow sponsored noopener">
+          <span>Xem giá Shopee</span>
+          <span aria-hidden="true">↗</span>
         </a>
-        <div class="vid"><a class="vchip" href="https://www.tiktok.com/@review.dangtien/video/7715375971905326357" target="_blank" rel="noopener">TikTok</a><a class="vchip" href="https://youtube.com/shorts/HUBayFmGiWA" target="_blank" rel="noopener">Shorts</a><a class="vchip" href="https://www.facebook.com/reel/3649576458546453/" target="_blank" rel="noopener">Facebook</a></div>
+        <nav class="cell-videos" aria-label="Video sản phẩm"><a class="vlink" href="https://www.tiktok.com/@review.dangtien/video/7715375971905326357" target="_blank" rel="noopener">TikTok</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://youtube.com/shorts/HUBayFmGiWA" target="_blank" rel="noopener">Shorts</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.facebook.com/reel/3649576458546453/" target="_blank" rel="noopener">Facebook</a></nav>
       </div>
-    </li>
-    <li class="card" data-nn="18" data-cat="desk-tech" data-long="0" data-q="18 #18 webcam logitech c920 hd pro full hd 1080p bàn làm việc &amp; gaming">
-      <div class="card-top">
-        <div class="badge-row">
-          <span class="so">#18</span>
-          <span class="cat-pill">Bàn làm việc &amp; Gaming</span>
-        </div>
-        
+    </article>
+    <article class="cell" data-nn="18" data-cat="desk-tech" data-long="0" data-q="18 #18 webcam logitech c920 hd pro full hd 1080p bàn làm việc">
+      <div class="cell-head">
+        <span class="cell-num">#18</span>
+        <span class="cell-meta">Bàn làm việc</span>
       </div>
-      <div class="card-body">
+      <div class="cell-body">
         <h2>Webcam Logitech C920 HD Pro Full HD 1080p</h2>
         
       </div>
-      <div class="card-foot">
-        <a class="mua" href="https://s.shopee.vn/4LLK4Eh0a6" target="_blank" rel="nofollow sponsored noopener">
-          <span>Xem giá trên Shopee</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+      <div class="cell-foot">
+        <a class="cta-buy" href="https://s.shopee.vn/4LLK4Eh0a6" target="_blank" rel="nofollow sponsored noopener">
+          <span>Xem giá Shopee</span>
+          <span aria-hidden="true">↗</span>
         </a>
-        <div class="vid"><a class="vchip" href="https://youtube.com/shorts/bPYvaoDNms0" target="_blank" rel="noopener">Shorts</a><a class="vchip" href="https://www.facebook.com/reel/3437746186613222/" target="_blank" rel="noopener">Facebook</a></div>
+        <nav class="cell-videos" aria-label="Video sản phẩm"><a class="vlink" href="https://youtube.com/shorts/bPYvaoDNms0" target="_blank" rel="noopener">Shorts</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.facebook.com/reel/3437746186613222/" target="_blank" rel="noopener">Facebook</a></nav>
       </div>
-    </li>
-    <li class="card" data-nn="15" data-cat="power-connect" data-long="0" data-q="15 #15 củ sạc nhanh baseus gan5 pro 65w (2c+1a, kèm cáp 100w) sạc, pin &amp; kết nối">
-      <div class="card-top">
-        <div class="badge-row">
-          <span class="so">#15</span>
-          <span class="cat-pill">Sạc, Pin &amp; Kết nối</span>
-        </div>
-        
+    </article>
+    <article class="cell" data-nn="15" data-cat="power-connect" data-long="0" data-q="15 #15 củ sạc nhanh baseus gan5 pro 65w (2c+1a, kèm cáp 100w) sạc &amp; kết nối">
+      <div class="cell-head">
+        <span class="cell-num">#15</span>
+        <span class="cell-meta">Sạc &amp; Kết nối</span>
       </div>
-      <div class="card-body">
+      <div class="cell-body">
         <h2>Củ sạc nhanh Baseus GaN5 Pro 65W (2C+1A, kèm cáp 100W)</h2>
         
       </div>
-      <div class="card-foot">
-        <a class="mua" href="https://s.shopee.vn/gS1hIzbln" target="_blank" rel="nofollow sponsored noopener">
-          <span>Xem giá trên Shopee</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+      <div class="cell-foot">
+        <a class="cta-buy" href="https://s.shopee.vn/gS1hIzbln" target="_blank" rel="nofollow sponsored noopener">
+          <span>Xem giá Shopee</span>
+          <span aria-hidden="true">↗</span>
         </a>
-        <div class="vid"><a class="vchip" href="https://youtube.com/shorts/NW5UfIFpZm4" target="_blank" rel="noopener">Shorts</a><a class="vchip" href="https://www.facebook.com/reel/4683702668571930/" target="_blank" rel="noopener">Facebook</a></div>
+        <nav class="cell-videos" aria-label="Video sản phẩm"><a class="vlink" href="https://youtube.com/shorts/NW5UfIFpZm4" target="_blank" rel="noopener">Shorts</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.facebook.com/reel/4683702668571930/" target="_blank" rel="noopener">Facebook</a></nav>
       </div>
-    </li>
-    <li class="card" data-nn="10" data-cat="home-living" data-long="0" data-q="10 #10 locknlock-ejf881 gia dụng &amp; thú cưng">
-      <div class="card-top">
-        <div class="badge-row">
-          <span class="so">#10</span>
-          <span class="cat-pill">Gia dụng &amp; Thú cưng</span>
-        </div>
-        
+    </article>
+    <article class="cell" data-nn="10" data-cat="home-living" data-long="0" data-q="10 #10 locknlock-ejf881 gia dụng">
+      <div class="cell-head">
+        <span class="cell-num">#10</span>
+        <span class="cell-meta">Gia dụng</span>
       </div>
-      <div class="card-body">
+      <div class="cell-body">
         <h2>locknlock-ejf881</h2>
         
       </div>
-      <div class="card-foot">
-        <a class="mua" href="https://s.shopee.vn/5AuR3SHT88" target="_blank" rel="nofollow sponsored noopener">
-          <span>Xem giá trên Shopee</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+      <div class="cell-foot">
+        <a class="cta-buy" href="https://s.shopee.vn/5AuR3SHT88" target="_blank" rel="nofollow sponsored noopener">
+          <span>Xem giá Shopee</span>
+          <span aria-hidden="true">↗</span>
         </a>
-        <div class="vid"><a class="vchip" href="https://www.tiktok.com/@review.dangtien/video/7714994099622841621" target="_blank" rel="noopener">TikTok</a><a class="vchip" href="https://youtube.com/shorts/Dcs8im3hYu8" target="_blank" rel="noopener">Shorts</a><a class="vchip" href="https://www.facebook.com/reel/1143246471646687/" target="_blank" rel="noopener">Facebook</a></div>
+        <nav class="cell-videos" aria-label="Video sản phẩm"><a class="vlink" href="https://www.tiktok.com/@review.dangtien/video/7714994099622841621" target="_blank" rel="noopener">TikTok</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://youtube.com/shorts/Dcs8im3hYu8" target="_blank" rel="noopener">Shorts</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.facebook.com/reel/1143246471646687/" target="_blank" rel="noopener">Facebook</a></nav>
       </div>
-    </li>
-    <li class="card" data-nn="9" data-cat="power-connect" data-long="0" data-q="09 #09 router wi-fi 6 asus rt-ax57 (ax3000, 4 cổng lan, aimesh) sạc, pin &amp; kết nối">
-      <div class="card-top">
-        <div class="badge-row">
-          <span class="so">#09</span>
-          <span class="cat-pill">Sạc, Pin &amp; Kết nối</span>
-        </div>
-        
+    </article>
+    <article class="cell" data-nn="9" data-cat="power-connect" data-long="0" data-q="09 #09 router wi-fi 6 asus rt-ax57 (ax3000, 4 cổng lan, aimesh) sạc &amp; kết nối">
+      <div class="cell-head">
+        <span class="cell-num">#09</span>
+        <span class="cell-meta">Sạc &amp; Kết nối</span>
       </div>
-      <div class="card-body">
+      <div class="cell-body">
         <h2>Router Wi-Fi 6 ASUS RT-AX57 (AX3000, 4 cổng LAN, AiMesh)</h2>
         
       </div>
-      <div class="card-foot">
-        <a class="mua" href="https://s.shopee.vn/4fyASUCbt4" target="_blank" rel="nofollow sponsored noopener">
-          <span>Xem giá trên Shopee</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+      <div class="cell-foot">
+        <a class="cta-buy" href="https://s.shopee.vn/4fyASUCbt4" target="_blank" rel="nofollow sponsored noopener">
+          <span>Xem giá Shopee</span>
+          <span aria-hidden="true">↗</span>
         </a>
-        <div class="vid"><a class="vchip" href="https://youtube.com/shorts/o62HVjAyeC0" target="_blank" rel="noopener">Shorts</a><a class="vchip" href="https://www.facebook.com/reel/1495527399174183/" target="_blank" rel="noopener">Facebook</a></div>
+        <nav class="cell-videos" aria-label="Video sản phẩm"><a class="vlink" href="https://youtube.com/shorts/o62HVjAyeC0" target="_blank" rel="noopener">Shorts</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.facebook.com/reel/1495527399174183/" target="_blank" rel="noopener">Facebook</a></nav>
       </div>
-    </li>
-    <li class="card" data-nn="7" data-cat="desk-tech" data-long="0" data-q="07 #07 chuột không dây logitech mx master 3s bàn làm việc &amp; gaming">
-      <div class="card-top">
-        <div class="badge-row">
-          <span class="so">#07</span>
-          <span class="cat-pill">Bàn làm việc &amp; Gaming</span>
-        </div>
-        
+    </article>
+    <article class="cell" data-nn="7" data-cat="desk-tech" data-long="0" data-q="07 #07 chuột không dây logitech mx master 3s bàn làm việc">
+      <div class="cell-head">
+        <span class="cell-num">#07</span>
+        <span class="cell-meta">Bàn làm việc</span>
       </div>
-      <div class="card-body">
+      <div class="cell-body">
         <h2>Chuột không dây Logitech MX Master 3S</h2>
-        <p class="ghi"><span>Lưu ý:</span> ĐÃ QUA SỬ DỤNG (giá mềm hơn hàng mới) và có nhiều mẫu, nhớ chọn phân loại MX Master 3S, hỏi shop tình trạng máy và thời gian bảo hành trước khi đặt nha</p>
+        <p class="cell-note">ĐÃ QUA SỬ DỤNG (giá mềm hơn hàng mới) và có nhiều mẫu, nhớ chọn phân loại MX Master 3S, hỏi shop tình trạng máy và thời gian bảo hành trước khi đặt nha</p>
       </div>
-      <div class="card-foot">
-        <a class="mua" href="https://s.shopee.vn/5fqheE9VXx" target="_blank" rel="nofollow sponsored noopener">
-          <span>Xem giá trên Shopee</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+      <div class="cell-foot">
+        <a class="cta-buy" href="https://s.shopee.vn/5fqheE9VXx" target="_blank" rel="nofollow sponsored noopener">
+          <span>Xem giá Shopee</span>
+          <span aria-hidden="true">↗</span>
         </a>
-        <div class="vid"><a class="vchip" href="https://youtube.com/shorts/cG_S8pcP2Wg" target="_blank" rel="noopener">Shorts</a><a class="vchip" href="https://www.facebook.com/reel/1715022633371559/" target="_blank" rel="noopener">Facebook</a></div>
+        <nav class="cell-videos" aria-label="Video sản phẩm"><a class="vlink" href="https://youtube.com/shorts/cG_S8pcP2Wg" target="_blank" rel="noopener">Shorts</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.facebook.com/reel/1715022633371559/" target="_blank" rel="noopener">Facebook</a></nav>
       </div>
-    </li>
-    <li class="card" data-nn="6" data-cat="home-living" data-long="1" data-q="06 #06 robot hút bụi lau nhà roborock q revo edge gia dụng &amp; thú cưng">
-      <div class="card-top">
-        <div class="badge-row">
-          <span class="so">#06</span>
-          <span class="cat-pill">Gia dụng &amp; Thú cưng</span>
-        </div>
-        <span class="long-pill">Có video 16:9</span>
+    </article>
+    <article class="cell" data-nn="6" data-cat="home-living" data-long="1" data-q="06 #06 robot hút bụi lau nhà roborock q revo edge gia dụng">
+      <div class="cell-head">
+        <span class="cell-num">#06</span>
+        <span class="cell-meta">Gia dụng · VIDEO 16:9</span>
       </div>
-      <div class="card-body">
+      <div class="cell-body">
         <h2>Robot hút bụi lau nhà Roborock Q Revo Edge</h2>
         
       </div>
-      <div class="card-foot">
-        <a class="mua" href="https://s.shopee.vn/5AuR3LBlwB" target="_blank" rel="nofollow sponsored noopener">
-          <span>Xem giá trên Shopee</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+      <div class="cell-foot">
+        <a class="cta-buy" href="https://s.shopee.vn/5AuR3LBlwB" target="_blank" rel="nofollow sponsored noopener">
+          <span>Xem giá Shopee</span>
+          <span aria-hidden="true">↗</span>
         </a>
-        <div class="vid"><a class="vchip vchip-long" href="https://youtu.be/qG4Kl-G9ke4" target="_blank" rel="noopener">YouTube Dài</a><a class="vchip" href="https://youtube.com/shorts/uBfF7QNKGF8" target="_blank" rel="noopener">Shorts</a><a class="vchip" href="https://www.facebook.com/reel/2188230138442307/" target="_blank" rel="noopener">Facebook</a></div>
+        <nav class="cell-videos" aria-label="Video sản phẩm"><a class="vlink vlink-long" href="https://youtu.be/qG4Kl-G9ke4" target="_blank" rel="noopener">YouTube 16:9</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://youtube.com/shorts/uBfF7QNKGF8" target="_blank" rel="noopener">Shorts</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.facebook.com/reel/2188230138442307/" target="_blank" rel="noopener">Facebook</a></nav>
       </div>
-    </li>
-    <li class="card" data-nn="5" data-cat="home-living" data-long="1" data-q="05 #05 máy hút bụi lau sàn khô ướt dreame h12 pro gia dụng &amp; thú cưng">
-      <div class="card-top">
-        <div class="badge-row">
-          <span class="so">#05</span>
-          <span class="cat-pill">Gia dụng &amp; Thú cưng</span>
-        </div>
-        <span class="long-pill">Có video 16:9</span>
+    </article>
+    <article class="cell" data-nn="5" data-cat="home-living" data-long="1" data-q="05 #05 máy hút bụi lau sàn khô ướt dreame h12 pro gia dụng">
+      <div class="cell-head">
+        <span class="cell-num">#05</span>
+        <span class="cell-meta">Gia dụng · VIDEO 16:9</span>
       </div>
-      <div class="card-body">
+      <div class="cell-body">
         <h2>Máy hút bụi lau sàn khô ướt Dreame H12 Pro</h2>
-        <p class="ghi"><span>Lưu ý:</span> Nhớ chọn phân loại H12 Pro khi đặt. Lau xong nhớ đổ bình nước bẩn, và chỉ pha dung dịch lau của Dreame theo sách hướng dẫn nha</p>
+        <p class="cell-note">Nhớ chọn phân loại H12 Pro khi đặt. Lau xong nhớ đổ bình nước bẩn, và chỉ pha dung dịch lau của Dreame theo sách hướng dẫn nha</p>
       </div>
-      <div class="card-foot">
-        <a class="mua" href="https://s.shopee.vn/50b0qrgDWD" target="_blank" rel="nofollow sponsored noopener">
-          <span>Xem giá trên Shopee</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+      <div class="cell-foot">
+        <a class="cta-buy" href="https://s.shopee.vn/50b0qrgDWD" target="_blank" rel="nofollow sponsored noopener">
+          <span>Xem giá Shopee</span>
+          <span aria-hidden="true">↗</span>
         </a>
-        <div class="vid"><a class="vchip vchip-long" href="https://youtu.be/7PDuV4X6htM" target="_blank" rel="noopener">YouTube Dài</a><a class="vchip" href="https://www.tiktok.com/@review.dangtien/video/7714884975195131157" target="_blank" rel="noopener">TikTok</a><a class="vchip" href="https://youtube.com/shorts/noXOcqDdvSs" target="_blank" rel="noopener">Shorts</a><a class="vchip" href="https://www.facebook.com/reel/1188320190215409/" target="_blank" rel="noopener">Facebook</a></div>
+        <nav class="cell-videos" aria-label="Video sản phẩm"><a class="vlink vlink-long" href="https://youtu.be/7PDuV4X6htM" target="_blank" rel="noopener">YouTube 16:9</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.tiktok.com/@review.dangtien/video/7714884975195131157" target="_blank" rel="noopener">TikTok</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://youtube.com/shorts/noXOcqDdvSs" target="_blank" rel="noopener">Shorts</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.facebook.com/reel/1188320190215409/" target="_blank" rel="noopener">Facebook</a></nav>
       </div>
-    </li>
-    <li class="card" data-nn="4" data-cat="home-living" data-long="1" data-q="04 #04 máy lọc không khí levoit core 300s (hepa h13, phòng tới 41 m²) gia dụng &amp; thú cưng">
-      <div class="card-top">
-        <div class="badge-row">
-          <span class="so">#04</span>
-          <span class="cat-pill">Gia dụng &amp; Thú cưng</span>
-        </div>
-        <span class="long-pill">Có video 16:9</span>
+    </article>
+    <article class="cell" data-nn="4" data-cat="home-living" data-long="1" data-q="04 #04 máy lọc không khí levoit core 300s (hepa h13, phòng tới 41 m²) gia dụng">
+      <div class="cell-head">
+        <span class="cell-num">#04</span>
+        <span class="cell-meta">Gia dụng · VIDEO 16:9</span>
       </div>
-      <div class="card-body">
+      <div class="cell-body">
         <h2>Máy lọc không khí Levoit Core 300S (HEPA H13, phòng tới 41 m²)</h2>
-        <p class="ghi"><span>Lưu ý:</span> Nhớ chọn phân loại Core 300S khi đặt. Nhớ gỡ hết túi nhựa bọc lõi trước khi bật máy, và đặt máy chừa trống khoảng 38 cm xung quanh nha</p>
+        <p class="cell-note">Nhớ chọn phân loại Core 300S khi đặt. Nhớ gỡ hết túi nhựa bọc lõi trước khi bật máy, và đặt máy chừa trống khoảng 38 cm xung quanh nha</p>
       </div>
-      <div class="card-foot">
-        <a class="mua" href="https://s.shopee.vn/2BGpTdS6oS" target="_blank" rel="nofollow sponsored noopener">
-          <span>Xem giá trên Shopee</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+      <div class="cell-foot">
+        <a class="cta-buy" href="https://s.shopee.vn/2BGpTdS6oS" target="_blank" rel="nofollow sponsored noopener">
+          <span>Xem giá Shopee</span>
+          <span aria-hidden="true">↗</span>
         </a>
-        <div class="vid"><a class="vchip vchip-long" href="https://youtu.be/JvKAssaL3wI" target="_blank" rel="noopener">YouTube Dài</a><a class="vchip" href="https://www.tiktok.com/@review.dangtien/video/7713807551611096340" target="_blank" rel="noopener">TikTok</a><a class="vchip" href="https://youtube.com/shorts/I-uCTQoTOcE" target="_blank" rel="noopener">Shorts</a><a class="vchip" href="https://www.facebook.com/reel/1030970252612081" target="_blank" rel="noopener">Facebook</a></div>
+        <nav class="cell-videos" aria-label="Video sản phẩm"><a class="vlink vlink-long" href="https://youtu.be/JvKAssaL3wI" target="_blank" rel="noopener">YouTube 16:9</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.tiktok.com/@review.dangtien/video/7713807551611096340" target="_blank" rel="noopener">TikTok</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://youtube.com/shorts/I-uCTQoTOcE" target="_blank" rel="noopener">Shorts</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.facebook.com/reel/1030970252612081" target="_blank" rel="noopener">Facebook</a></nav>
       </div>
-    </li>
-    <li class="card" data-nn="3" data-cat="smart-home" data-long="1" data-q="03 #03 camera tp-link tapo c225 (2k, xoay 360°) camera &amp; nhà thông minh">
-      <div class="card-top">
-        <div class="badge-row">
-          <span class="so">#03</span>
-          <span class="cat-pill">Camera &amp; Nhà thông minh</span>
-        </div>
-        <span class="long-pill">Có video 16:9</span>
+    </article>
+    <article class="cell" data-nn="3" data-cat="smart-home" data-long="1" data-q="03 #03 camera tp-link tapo c225 (2k, xoay 360°) nhà thông minh">
+      <div class="cell-head">
+        <span class="cell-num">#03</span>
+        <span class="cell-meta">Nhà thông minh · VIDEO 16:9</span>
       </div>
-      <div class="card-body">
+      <div class="cell-body">
         <h2>Camera TP-Link Tapo C225 (2K, xoay 360°)</h2>
-        <p class="ghi"><span>Lưu ý:</span> Nhớ chọn phân loại C225 khi đặt. Mua kèm thẻ microSD Class 10 trở lên và đặt camera gần cục phát Wi-Fi nha</p>
+        <p class="cell-note">Nhớ chọn phân loại C225 khi đặt. Mua kèm thẻ microSD Class 10 trở lên và đặt camera gần cục phát Wi-Fi nha</p>
       </div>
-      <div class="card-foot">
-        <a class="mua" href="https://s.shopee.vn/1LhhsdjVLW" target="_blank" rel="nofollow sponsored noopener">
-          <span>Xem giá trên Shopee</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+      <div class="cell-foot">
+        <a class="cta-buy" href="https://s.shopee.vn/1LhhsdjVLW" target="_blank" rel="nofollow sponsored noopener">
+          <span>Xem giá Shopee</span>
+          <span aria-hidden="true">↗</span>
         </a>
-        <div class="vid"><a class="vchip vchip-long" href="https://youtu.be/cg1jAd8SR8c" target="_blank" rel="noopener">YouTube Dài</a><a class="vchip" href="https://www.tiktok.com/@review.dangtien/video/7714606394023939348" target="_blank" rel="noopener">TikTok</a><a class="vchip" href="https://youtube.com/shorts/KCnVP4lwCYQ" target="_blank" rel="noopener">Shorts</a><a class="vchip" href="https://www.facebook.com/reel/1974763000596102/" target="_blank" rel="noopener">Facebook</a></div>
+        <nav class="cell-videos" aria-label="Video sản phẩm"><a class="vlink vlink-long" href="https://youtu.be/cg1jAd8SR8c" target="_blank" rel="noopener">YouTube 16:9</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.tiktok.com/@review.dangtien/video/7714606394023939348" target="_blank" rel="noopener">TikTok</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://youtube.com/shorts/KCnVP4lwCYQ" target="_blank" rel="noopener">Shorts</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.facebook.com/reel/1974763000596102/" target="_blank" rel="noopener">Facebook</a></nav>
       </div>
-    </li>
-    <li class="card" data-nn="2" data-cat="home-living" data-long="0" data-q="02 #02 inochi yoko xay tỏi ớt gia dụng &amp; thú cưng">
-      <div class="card-top">
-        <div class="badge-row">
-          <span class="so">#02</span>
-          <span class="cat-pill">Gia dụng &amp; Thú cưng</span>
-        </div>
-        
+    </article>
+    <article class="cell" data-nn="2" data-cat="home-living" data-long="0" data-q="02 #02 inochi yoko xay tỏi ớt gia dụng">
+      <div class="cell-head">
+        <span class="cell-num">#02</span>
+        <span class="cell-meta">Gia dụng</span>
       </div>
-      <div class="card-body">
+      <div class="cell-body">
         <h2>Inochi Yoko xay tỏi ớt</h2>
         
       </div>
-      <div class="card-foot">
-        <a class="mua" href="https://s.shopee.vn/9zzfL9V9oV" target="_blank" rel="nofollow sponsored noopener">
-          <span>Xem giá trên Shopee</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+      <div class="cell-foot">
+        <a class="cta-buy" href="https://s.shopee.vn/9zzfL9V9oV" target="_blank" rel="nofollow sponsored noopener">
+          <span>Xem giá Shopee</span>
+          <span aria-hidden="true">↗</span>
         </a>
-        <div class="vid"><a class="vchip" href="https://www.tiktok.com/@review.dangtien/video/7714145981473885461" target="_blank" rel="noopener">TikTok</a><a class="vchip" href="https://youtube.com/shorts/Ji_bmjthVoE" target="_blank" rel="noopener">Shorts</a><a class="vchip" href="https://www.facebook.com/reel/1821670259045690/" target="_blank" rel="noopener">Facebook</a></div>
+        <nav class="cell-videos" aria-label="Video sản phẩm"><a class="vlink" href="https://www.tiktok.com/@review.dangtien/video/7714145981473885461" target="_blank" rel="noopener">TikTok</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://youtube.com/shorts/Ji_bmjthVoE" target="_blank" rel="noopener">Shorts</a><span class="vsep" aria-hidden="true">/</span><a class="vlink" href="https://www.facebook.com/reel/1821670259045690/" target="_blank" rel="noopener">Facebook</a></nav>
       </div>
-    </li>
-  </ul>
+    </article>
+  </div>
 
-  <div id="emptyBox" class="empty-state">
-    <p>Không tìm thấy sản phẩm khớp với từ khóa hoặc bộ lọc hiện tại.</p>
-    <button type="button" id="resetBtn" class="reset-btn">Xem lại toàn bộ 17 sản phẩm</button>
+  <div id="emptyBox" class="empty">
+    <p>Không có sản phẩm khớp với từ khóa hoặc bộ lọc đang chọn.</p>
+    <button type="button" id="resetBtn" class="btn-reset">Hiển thị lại toàn bộ</button>
   </div>
 
   <footer>
-    <span>Giá bán, mã giảm giá và tình trạng kho do Shopee cập nhật theo ngày.</span>
-    <span>Cập nhật tự động: 6/12/2026 · Review Đáng Tiền</span>
+    <span>Giá và ưu đãi do Shopee cập nhật theo ngày.</span>
+    <span>Cập nhật: 6/12/2026 · Review Đáng Tiền</span>
   </footer>
 </main>
 
@@ -1108,8 +944,10 @@
   const countText = document.getElementById('countText');
   const emptyBox = document.getElementById('emptyBox');
   const resetBtn = document.getElementById('resetBtn');
-  const filterBtns = Array.from(document.querySelectorAll('.pill[data-filter]'));
-  const cards = Array.from(ds.querySelectorAll('.card'));
+  const filterTabs = Array.from(document.querySelectorAll('.tab[data-filter]'));
+  const jumpLinks = Array.from(document.querySelectorAll('[data-jump]'));
+  const jumpLong = document.getElementById('jumpLong');
+  const cards = Array.from(ds.querySelectorAll('.cell'));
   let activeCat = 'all';
 
   function applyState() {
@@ -1123,40 +961,35 @@
       const nb = Number(b.dataset.nn);
       return mode === 'asc' ? na - nb : nb - na;
     });
-    for (const li of sorted) ds.appendChild(li);
+    for (const el of sorted) ds.appendChild(el);
 
     let shown = 0;
-    for (const li of sorted) {
-      const matchQuery = !token || li.dataset.q.includes(token);
-      const matchCat = activeCat === 'all' || li.dataset.cat === activeCat;
-      const matchLong = mode !== 'long' || li.dataset.long === '1';
-      const ok = matchQuery && matchCat && matchLong;
-      li.style.display = ok ? '' : 'none';
+    for (const el of sorted) {
+      const okQ = !token || el.dataset.q.includes(token);
+      const okC = activeCat === 'all' || el.dataset.cat === activeCat;
+      const okL = mode !== 'long' || el.dataset.long === '1';
+      const ok = okQ && okC && okL;
+      el.style.display = ok ? '' : 'none';
       if (ok) shown++;
     }
-    countText.textContent = shown === cards.length
-      ? 'Đang hiển thị toàn bộ ' + cards.length + ' sản phẩm'
-      : 'Tìm thấy ' + shown + ' / ' + cards.length + ' sản phẩm';
+    countText.textContent = shown + ' / ' + cards.length + ' sản phẩm';
     emptyBox.classList.toggle('show', shown === 0);
+  }
+
+  function setCat(cat) {
+    activeCat = cat;
+    filterTabs.forEach((b) => b.classList.toggle('active', b.dataset.filter === cat));
+    applyState();
   }
 
   q.addEventListener('input', applyState);
   sortSel.addEventListener('change', applyState);
   clearBtn.addEventListener('click', () => { q.value = ''; applyState(); q.focus(); });
-  resetBtn.addEventListener('click', () => {
-    q.value = '';
-    activeCat = 'all';
-    sortSel.value = 'desc';
-    filterBtns.forEach((b) => b.classList.toggle('active', b.dataset.filter === 'all'));
-    applyState();
-  });
-  filterBtns.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      activeCat = btn.dataset.filter || 'all';
-      filterBtns.forEach((b) => b.classList.toggle('active', b === btn));
-      applyState();
-    });
-  });
+  resetBtn.addEventListener('click', () => { q.value = ''; sortSel.value = 'desc'; setCat('all'); });
+  filterTabs.forEach((btn) => btn.addEventListener('click', () => setCat(btn.dataset.filter || 'all')));
+  jumpLinks.forEach((a) => a.addEventListener('click', () => { sortSel.value = 'desc'; setCat(a.dataset.jump || 'all'); }));
+  jumpLong?.addEventListener('click', () => { sortSel.value = 'long'; setCat('all'); });
+
   document.addEventListener('keydown', (e) => {
     if (e.key === '/' && document.activeElement !== q && !/input|textarea|select/i.test(document.activeElement?.tagName || '')) {
       e.preventDefault();
@@ -1164,21 +997,18 @@
     }
   });
 
-  // Theme switch (Auto -> Light -> Dark)
   const root = document.documentElement;
   const themeBtn = document.getElementById('themeBtn');
-  const themeLabel = document.getElementById('themeLabel');
   const savedTheme = localStorage.getItem('rdt-theme') || 'auto';
   function setTheme(t) {
     root.setAttribute('data-theme', t);
     localStorage.setItem('rdt-theme', t);
-    themeLabel.textContent = t === 'light' ? 'Nền Sáng' : t === 'dark' ? 'Nền Tối' : 'Tự động';
+    themeBtn.textContent = t === 'light' ? 'Sáng' : t === 'dark' ? 'Tối' : 'Tự động';
   }
   setTheme(savedTheme);
   themeBtn.addEventListener('click', () => {
     const cur = root.getAttribute('data-theme') || 'auto';
-    const next = cur === 'auto' ? 'light' : cur === 'light' ? 'dark' : 'auto';
-    setTheme(next);
+    setTheme(cur === 'auto' ? 'light' : cur === 'light' ? 'dark' : 'auto');
   });
 </script>
 </body>
