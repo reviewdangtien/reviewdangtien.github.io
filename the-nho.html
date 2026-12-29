@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thẻ nhớ camera lưu được bao nhiêu ngày? Tính theo dung lượng và độ phân giải | Review Đáng Tiền</title>
+<meta name="description" content="Thẻ 32, 64, 128, 256 GB ghi camera liên tục được mấy ngày? Chọn dung lượng thẻ và độ phân giải (2MP, 4MP, 5MP, 8MP) theo bảng ước tính của TP-Link, hoặc nhập bitrate của camera nhà bạn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --nen: #F3E6CF; --muc: #1F2A3A; --do: #D2452F; --the: #FFF8EC; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--nen); color: var(--muc); font: 16px/1.55 "Be Vietnam Pro", system-ui, sans-serif; }
+  main { max-width: 560px; margin: 0 auto; padding: 28px 18px 60px; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 6px 0 6px; font-weight: 800; }
+  h1 span { color: var(--do); }
+  .o { background: var(--the); border: 3px solid var(--muc); border-radius: 16px; padding: 18px; margin-bottom: 16px; }
+  label { display: block; font-weight: 600; margin: 12px 0 6px; }
+  .chon { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chon button { font: inherit; font-size: 15px; padding: 7px 12px; border: 2px solid var(--muc); border-radius: 999px; background: #fff; cursor: pointer; }
+  .chon button.bat { background: var(--muc); color: #fff; }
+  input { width: 100%; font: inherit; font-size: 20px; padding: 10px 12px; border: 2px solid var(--muc); border-radius: 10px; background: #fff; }
+  .kq b { font-size: 30px; font-weight: 800; color: var(--do); }
+  .nho { font-size: 14px; opacity: .85; }
+  a { color: var(--do); font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <a href="./" class="nho">← Review Đáng Tiền</a>
+  <h1>Thẻ nhớ camera lưu được <span>bao nhiêu ngày</span>?</h1>
+  <p>Số ngày lưu không do thẻ quyết một mình: thẻ chứa được bao nhiêu, chia cho mỗi ngày camera ghi ra bao nhiêu. Độ phân giải càng cao, mỗi ngày càng tốn chỗ.</p>
+
+  <div class="o">
+    <label>Dung lượng thẻ</label>
+    <div class="chon" id="gb"><button data-v="32">32 GB</button><button data-v="64">64 GB</button><button data-v="128" class="bat">128 GB</button><button data-v="256">256 GB</button><button data-v="512">512 GB</button></div>
+    <label>Độ phân giải camera ghi (15 hình/giây)</label>
+    <div class="chon" id="mp"><button data-v="2" class="bat">2MP · 1080p</button><button data-v="4">4MP · 2K</button><button data-v="5">5MP</button><button data-v="8">8MP · 4K</button></div>
+    <label for="mb">Hoặc nhập bitrate camera nhà bạn (Mbps, để trống nếu không biết)</label>
+    <input id="mb" type="number" inputmode="decimal" min="0" step="any" placeholder="ví dụ 1,5">
+  </div>
+
+  <div class="o kq" aria-live="polite">
+    <div>Ghi liên tục 24/24: khoảng <b id="ngay">–</b></div>
+    <div class="nho" id="giai"></div>
+  </div>
+
+  <div class="o nho">
+    <b>Con số này lấy từ đâu?</b> Bảng ước tính của TP-Link cho camera Tapo/Kasa: thẻ 128 GB ghi liên tục được khoảng 384 giờ ở 2MP, 192 giờ ở 4MP, 144 giờ ở 5MP, 96 giờ ở 8MP (15 hình/giây), đo bằng bitrate trung bình trong phòng thí nghiệm (<a href="https://www.tp-link.com/support/faq/3048/" rel="noopener">tp-link.com/support/faq/3048</a>). Ngoài đời cảnh càng nhiều chuyển động, đêm càng nhiễu thì càng tốn chỗ, nên cứ tính dư ra. Chỉ ghi khi có chuyển động thì lưu được lâu hơn nhiều, nhưng không còn đủ 24 giờ mỗi ngày.<br><br>
+    <b>Chọn bao nhiêu ngày là đủ?</b> Hỏi ngược lại: trong nhà mất một món, bao lâu bạn mới biết? Thẻ đầy mà bật ghi vòng thì hình mới đè lên hình cũ, nên thẻ phải nhớ được lâu hơn bạn.
+  </div>
+  <p class="nho">Trang của kênh <a href="./">Review Đáng Tiền</a>: tìm hiểu những con số trên món đồ quanh mình. Công cụ khác: <a href="tinh-dien.html">tính tiền điện một món đồ</a>.</p>
+</main>
+<script>
+  // giờ ghi cho thẻ 128 GB theo bảng TP-Link (FAQ 3048), 15 fps
+  const GIO128 = {2: 384, 4: 192, 5: 144, 8: 96};
+  let gb = 128, mp = 2;
+  const so = (x) => x.toLocaleString('vi-VN', {maximumFractionDigits: 1});
+  function tinh() {
+    const mb = parseFloat(String(document.getElementById('mb').value).replace(',', '.'));
+    let gio, giai;
+    if (mb > 0) { gio = gb * 8000 / mb / 3600; giai = `Tính theo ${so(mb)} Mbps: mỗi ngày ghi khoảng ${so(mb * 86400 / 8000)} GB (chưa trừ phần thẻ dành cho hệ thống).`; }
+    else { gio = GIO128[mp] * gb / 128; giai = `Theo bảng TP-Link: ${gb} GB ở ${mp}MP ≈ ${so(gio)} giờ. Mỗi ngày tốn khoảng ${so(128 * 24 / GIO128[mp])} GB.`; }
+    document.getElementById('ngay').textContent = gio >= 48 ? so(gio / 24) + ' ngày' : so(gio) + ' giờ';
+    document.getElementById('giai').textContent = giai;
+  }
+  for (const [id, set] of [['gb', (v) => gb = v], ['mp', (v) => mp = v]]) document.querySelectorAll(`#${id} button`).forEach((b) => b.addEventListener('click', () => { document.querySelectorAll(`#${id} button`).forEach((x) => x.classList.remove('bat')); b.classList.add('bat'); set(+b.dataset.v); tinh(); }));
+  document.getElementById('mb').addEventListener('input', tinh);
+  tinh();
+</script>
+</body>
+</html>

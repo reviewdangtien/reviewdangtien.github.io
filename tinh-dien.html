@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tính tiền điện một món đồ: quạt, điều hoà, nồi cơm… | Review Đáng Tiền</title>
+<meta name="description" content="Nhập công suất, số giờ dùng mỗi ngày, ra số điện (kWh) mỗi tuần, mỗi tháng và tiền điện ước tính. Có sẵn ví dụ quạt, điều hoà, nồi cơm, máy lọc không khí.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --nen: #F3E6CF; --muc: #1F2A3A; --do: #D2452F; --xanh: #3E8E6B; --the: #FFF8EC; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--nen); color: var(--muc); font: 16px/1.55 "Be Vietnam Pro", system-ui, sans-serif; }
+  main { max-width: 560px; margin: 0 auto; padding: 28px 18px 60px; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 6px 0 6px; font-weight: 800; }
+  h1 span { color: var(--do); }
+  p.mo { margin: 0 0 22px; }
+  .o { background: var(--the); border: 3px solid var(--muc); border-radius: 16px; padding: 18px; margin-bottom: 16px; }
+  label { display: block; font-weight: 600; margin: 12px 0 4px; }
+  input { width: 100%; font: inherit; font-size: 20px; padding: 10px 12px; border: 2px solid var(--muc); border-radius: 10px; background: #fff; }
+  .mau { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+  .mau button { font: inherit; font-size: 14px; padding: 6px 10px; border: 2px solid var(--muc); border-radius: 999px; background: #fff; cursor: pointer; }
+  .mau button:hover { background: var(--nen); }
+  .kq { font-size: 18px; }
+  .kq b { font-size: 26px; font-weight: 800; }
+  .kq .do { color: var(--do); }
+  .nho { font-size: 14px; opacity: .8; }
+  .so-sanh { margin-top: 10px; padding-top: 10px; border-top: 2px dashed var(--muc); }
+  a { color: var(--do); font-weight: 600; }
+  footer { font-size: 14px; margin-top: 26px; opacity: .85; }
+</style>
+</head>
+<body>
+<main>
+  <a href="./" class="nho">← Review Đáng Tiền</a>
+  <h1>Món đồ này ăn <span>bao nhiêu số điện</span>?</h1>
+  <p class="mo">Một số điện là 1 kWh: một món 1.000 W chạy đúng một giờ. Nhập công suất và số giờ dùng, trang tự tính số điện và tiền điện ước tính.</p>
+
+  <div class="o">
+    <label for="w">Công suất (W)</label>
+    <input id="w" type="number" inputmode="decimal" min="0" step="any" value="38">
+    <div class="mau" aria-label="Ví dụ">
+      <button data-w="22.3" data-h="8">Quạt Xiaomi 2 Lite số 1 (22,3 W)</button>
+      <button data-w="38" data-h="8">Quạt Xiaomi 2 Lite định mức (38 W)</button>
+      <button data-w="800" data-h="8">Điều hoà 1 ngựa chạy hết sức (~800 W, ví dụ)</button>
+      <button data-w="40" data-h="10">Máy lọc không khí cỡ phòng ngủ (ví dụ 40 W)</button>
+    </div>
+    <label for="h">Số giờ dùng mỗi ngày</label>
+    <input id="h" type="number" inputmode="decimal" min="0" max="24" step="any" value="8">
+    <label for="d">Số ngày dùng mỗi tháng</label>
+    <input id="d" type="number" inputmode="numeric" min="0" max="31" step="1" value="30">
+    <label for="g">Giá một số điện (đồng/kWh)</label>
+    <input id="g" type="number" inputmode="numeric" min="0" step="1" value="3000">
+    <div class="nho">Lấy giá trên hoá đơn nhà bạn (EVN tính bậc thang, càng dùng nhiều giá mỗi số càng cao). 3.000 đ chỉ là số ví dụ.</div>
+  </div>
+
+  <div class="o kq" aria-live="polite">
+    <div>Mỗi tuần: <b id="tuan">–</b> số điện</div>
+    <div>Mỗi tháng: <b id="thang">–</b> số điện</div>
+    <div>Tiền điện mỗi tháng: <b class="do" id="tien">–</b></div>
+    <div class="so-sanh nho" id="ss"></div>
+  </div>
+
+  <div class="o nho">
+    <b>Đọc con số công suất cho đúng:</b> số in trên hộp thường là mức cao nhất (định mức). Quạt chạy số nhỏ, điều hoà biến tần khi phòng đã mát, nồi cơm lúc ủ… đều ăn ít hơn con số đó nhiều. Muốn tính rộng tay thì dùng số định mức; muốn sát thực tế thì tìm số hãng ghi cho đúng chế độ bạn hay dùng.
+  </div>
+
+  <footer>
+    Trang của kênh <a href="./">Review Đáng Tiền</a> — kênh tìm hiểu những con số trên món đồ quanh mình. Xem video giải thích "Một số điện mỗi tuần: tính lại cho đúng nhà bạn" trên TikTok, YouTube, Facebook. Công cụ khác: <a href="the-nho.html">thẻ nhớ camera lưu được bao nhiêu ngày</a>.
+  </footer>
+</main>
+<script>
+  const $ = (id) => document.getElementById(id);
+  const so = (x, n = 1) => x.toLocaleString('vi-VN', {maximumFractionDigits: n});
+  function tinh() {
+    const w = +$('w').value || 0, h = Math.min(+$('h').value || 0, 24), d = Math.min(+$('d').value || 0, 31), g = +$('g').value || 0;
+    const ngay = w * h / 1000, tuan = ngay * 7, thang = ngay * d;
+    $('tuan').textContent = so(tuan, tuan < 10 ? 2 : 1);
+    $('thang').textContent = so(thang, thang < 10 ? 2 : 1);
+    $('tien').textContent = so(Math.round(thang * g / 100) * 100, 0) + ' đ';
+    const gio1so = w > 0 ? 1000 / w : 0;
+    $('ss').textContent = w > 0 ? `Một số điện = món này chạy ${gio1so >= 1 ? so(gio1so) + ' giờ' : so(gio1so * 60, 0) + ' phút'}.` : '';
+  }
+  for (const id of ['w', 'h', 'd', 'g']) $(id).addEventListener('input', tinh);
+  document.querySelectorAll('.mau button').forEach((b) => b.addEventListener('click', () => { $('w').value = b.dataset.w; $('h').value = b.dataset.h; tinh(); }));
+  tinh();
+</script>
+</body>
+</html>
